@@ -1,0 +1,17 @@
+entries: 92
+first entry: mimetype compress=0 size=20
+xml/xhtml files parsed: 38
+manifest items: 89
+spine items: 35
+internal links checked: 366
+ncx navpoints: 363
+nav entries: 366
+img tags checked: 64
+
+spine text chars (incl. nav/titlepage): 3472100
+largest files: [('text/part012.xhtml', 296944), ('text/part015.xhtml', 265299), ('text/part010.xhtml', 256628), ('text/part008.xhtml', 246616)]
+source chars (paras 368..207560): 3462496
+generated chapter text chars: 3462496
+difference: 0
+
+FAILURES (0):
